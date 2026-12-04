@@ -1,0 +1,7 @@
+title:
+  es_es: "Restaurar\nDemolidos"
+  en_us: "Restore\nDemolished"
+tooltip:
+  es_es: Quita la demolición (Phase Demolished = None) de los elementos a demoler en la fase de la vista activa, para que pasen a "Existing to remain". Usa los seleccionados si hay; si no, todos los visibles en la vista. Shift+clic = todo el modelo.
+  en_us: Clears Phase Demolished (None) on elements demolished in the active view's phase so they become existing to remain. Uses the selection if any; otherwise all visible in the view. Shift+click = whole model.
+author: ""

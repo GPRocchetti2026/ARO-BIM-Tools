@@ -1,0 +1,7 @@
+title:
+  es_es: "Fecha"
+  en_us: "Date"
+tooltip:
+  es_es: Pone la fecha de hoy (o una fecha manual) en Project Issue Date y en Sheet Issue Date de todas las sheets.
+  en_us: Writes today's date (or a manual date) to Project Issue Date and to Sheet Issue Date on every sheet.
+author: ""

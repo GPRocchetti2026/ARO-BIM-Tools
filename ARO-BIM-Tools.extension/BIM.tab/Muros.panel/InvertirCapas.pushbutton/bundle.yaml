@@ -1,0 +1,7 @@
+title:
+  es_es: "Invertir\nCapas"
+  en_us: "Flip\nLayers"
+tooltip:
+  es_es: Invierte el orden de las capas de los muros seleccionados (las del exterior pasan al interior y viceversa). Pregunta si sobrescribir el tipo original o duplicarlo como "(invertido)" y asignarlo solo a esos muros.
+  en_us: Reverses the layer order of the selected walls (exterior layers become interior and vice versa). Asks whether to overwrite the original type or duplicate it as "(invertido)".
+author: ""

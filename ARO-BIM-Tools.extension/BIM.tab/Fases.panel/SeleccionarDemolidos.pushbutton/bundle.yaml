@@ -1,0 +1,7 @@
+title:
+  es_es: "Seleccionar\nDemolidos"
+  en_us: "Select\nDemolished"
+tooltip:
+  es_es: Selecciona los elementos con estado de fase "Demolished" (a demoler) en la fase de la vista activa. Clic = solo los visibles en la vista; Shift+clic = todo el modelo.
+  en_us: Selects elements whose phase status is "Demolished" in the active view's phase. Click = visible in view only; Shift+click = whole model.
+author: ""

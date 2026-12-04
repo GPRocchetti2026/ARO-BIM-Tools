@@ -1,0 +1,7 @@
+title:
+  es_es: "Reemplazar\nLuminarias"
+  en_us: "Replace\nFixtures"
+tooltip:
+  es_es: Reemplaza luminarias (u otras familias) por un tipo con distinto host, por ejemplo de hosteada en cielorraso a basada en cara o basada en nivel. Respeta ubicación, rotación y parámetros de instancia; las que no se puedan cambiar quedan intactas y se listan en un reporte. Un solo Ctrl+Z deshace todo.
+  en_us: Replaces light fixtures (or other families) with a type that uses a different host, e.g. from ceiling-hosted to face-based or level-based. Keeps location, rotation and instance parameters; the ones that can't be replaced are left untouched and listed in a report. A single Ctrl+Z undoes everything.
+author: ""

@@ -1,0 +1,7 @@
+title:
+  es_es: "Ajustar\nColumnas"
+  en_us: "Fit\nColumns"
+tooltip:
+  es_es: Ensancha cada columna de la tabla al texto más largo para que todas las filas queden en una línea. Funciona sobre la tabla activa, las tablas seleccionadas en un plano o las que elijas de una lista.
+  en_us: Widens each schedule column to fit its longest text so every row stays on one line.
+author: ""

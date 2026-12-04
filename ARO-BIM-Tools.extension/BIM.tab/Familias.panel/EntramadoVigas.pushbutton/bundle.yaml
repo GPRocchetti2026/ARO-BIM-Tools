@@ -1,0 +1,7 @@
+title:
+  es_es: "Entramado\nVigas"
+  en_us: "Beam\nGrid"
+tooltip:
+  es_es: Genera la familia paramétrica "Entramado de vigas de cielorraso" (modelo genérico sin host, vigas decorativas de madera en dos direcciones al mismo nivel). Parámetros de largo, ancho, cantidad de vigas por dirección, distancia a bordes, altura de cara inferior, sección y material. Al terminar la flexiona sola con varios valores, muestra un reporte, la guarda como .rfa y ofrece cargarla en el proyecto.
+  en_us: Generates the parametric family "Ceiling beam grid" (unhosted generic model, decorative wood beams in two directions at the same level). Parameters for length, width, beam count per direction, edge distance, bottom height, section and material. It then flexes itself with several values, shows a report, saves the .rfa and offers to load it into the project.
+author: ""

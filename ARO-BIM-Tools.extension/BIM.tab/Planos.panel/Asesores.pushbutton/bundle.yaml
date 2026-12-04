@@ -1,0 +1,7 @@
+title:
+  es_es: "Importar\nAsesor"
+  en_us: "Import\nConsultant"
+tooltip:
+  es_es: Lee número y nombre de hoja del PDF de un asesor y crea o actualiza esas hojas en la sheet list (placeholder sheets). Antes de aplicar muestra una tabla para revisar y editar.
+  en_us: Reads sheet numbers and names from a consultant PDF and creates or updates them as placeholder sheets in the sheet list. Shows an editable review table before applying.
+author: ""

@@ -1,0 +1,7 @@
+title:
+  es_es: "Recrear\nTablas P/V"
+  en_us: "Rebuild\nD/W Schedules"
+tooltip:
+  es_es: Elimina las tablas de planificación de Puertas y Ventanas y crea tablas nuevas con campos estándar.
+  en_us: Deletes existing Door and Window schedules and creates new standard ones.
+author: ""

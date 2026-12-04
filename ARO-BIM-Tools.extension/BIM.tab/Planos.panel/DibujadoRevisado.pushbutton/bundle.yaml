@@ -1,0 +1,7 @@
+title:
+  es_es: "Drawn /\nChecked"
+  en_us: "Drawn /\nChecked"
+tooltip:
+  es_es: Pone Drawn By y Checked By en todas las sheets del modelo (editar las iniciales en script.py).
+  en_us: Sets Drawn By and Checked By on every sheet in the model (edit the initials in script.py).
+author: ""

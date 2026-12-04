@@ -1,0 +1,7 @@
+title:
+  es_es: "Acotar\nMuros"
+  en_us: "Dimension\nWalls"
+tooltip:
+  es_es: Crea cotas de longitud en los muros seleccionados de la planta activa. Opcionalmente acota también los huecos (puertas y ventanas) en cadena, con la cota total por fuera.
+  en_us: Creates length dimensions for the selected walls in the active plan view. Optionally adds a chain dimension of openings (doors and windows) plus an overall dimension.
+author: ""

@@ -1,0 +1,7 @@
+title:
+  es_es: "Contorno\ndesde CAD"
+  en_us: "Boundary\nfrom CAD"
+tooltip:
+  es_es: Crea pisos, techos o regiones rellenas haciendo clic dentro de áreas cerradas formadas por las líneas de un CAD importado o vinculado (como el "pick internal point" de AutoCAD). Elegís las capas, el tipo y si se restan las islas interiores como huecos. Esc para terminar.
+  en_us: Creates floors, ceilings or filled regions by clicking inside closed areas formed by the lines of an imported or linked CAD (like AutoCAD's hatch "pick internal point"). Choose the layers, the type and whether inner islands are subtracted as openings. Esc to finish.
+author: ""

@@ -1,0 +1,20 @@
+{
+  "codigos": {
+    "FL": [
+      "FLORIDA BUILDING CODE EIGHTH EDITION (2023)",
+      "FLORIDA MECHANICAL CODE EIGHTH EDITION (2023)",
+      "FLORIDA PLUMBING CODE EIGHTH EDITION (2023)",
+      "NATIONAL ELECTRICAL CODE 2020",
+      "FLORIDA ACCESSIBILITY CODE EIGHTH EDITION (2023)",
+      "FLORIDA FIRE PREVENTION CODE EIGHTH EDITION (2023)"
+    ]
+  },
+  "zonificacion": [
+    {
+      "nombre": "EXAMPLE - replace with your jurisdiction's zoning layer",
+      "ciudad": "Your City",
+      "url": "https://<arcgis-server>/arcgis/rest/services/<Zoning>/MapServer/<layer>",
+      "campo": "ZONE"
+    }
+  ]
+}

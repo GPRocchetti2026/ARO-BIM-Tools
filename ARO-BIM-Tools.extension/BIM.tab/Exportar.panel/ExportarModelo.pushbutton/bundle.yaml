@@ -1,0 +1,7 @@
+title:
+  es_es: "Exportar\nmodelo"
+  en_us: "Export\nmodel"
+tooltip:
+  es_es: Exporta a JSON (en metros) los datos clave del modelo - niveles, locales con contorno, muros, pisos, puertas, ventanas, sanitarios, eléctricos, climatización, escaleras, columnas y shafts - para planificar instalaciones MEP fuera de Revit.
+  en_us: Exports key model data to JSON (in meters) - levels, rooms with boundaries, walls, floors, doors, windows, plumbing, electrical, mechanical, stairs, columns and shafts - to plan MEP outside Revit.
+author: ""

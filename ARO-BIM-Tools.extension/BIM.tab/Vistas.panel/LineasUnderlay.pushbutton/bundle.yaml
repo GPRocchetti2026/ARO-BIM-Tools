@@ -1,0 +1,7 @@
+title:
+  es_es: "Líneas\nUnderlay"
+  en_us: "Underlay\nLines"
+tooltip:
+  es_es: En todas las plantas con Underlay, pone los elementos que se ven solo por el underlay con línea Overhead/Dash/Dashed, grosor 1 y gris 50% (RGB 128). Shift+clic quita esos overrides.
+  en_us: In every plan view with an Underlay, sets elements shown only through the underlay to Overhead/Dash/Dashed lines, weight 1, 50% grey (RGB 128). Shift+click removes those overrides.
+author: ""

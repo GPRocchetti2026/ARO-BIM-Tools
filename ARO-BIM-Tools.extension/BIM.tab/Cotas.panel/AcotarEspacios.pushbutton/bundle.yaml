@@ -1,0 +1,7 @@
+title:
+  es_es: "Acotar\nEspacios"
+  en_us: "Dimension\nSpaces"
+tooltip:
+  es_es: Crea cotas interiores libres (de cara acabada a cara acabada de muro) en horizontal y vertical. Usa las habitaciones seleccionadas, todas las de la vista, o puntos que marques dentro de cada espacio.
+  en_us: Creates clear interior dimensions (finished wall face to finished wall face) horizontally and vertically, from selected rooms, all rooms in view, or points you pick inside each space.
+author: ""

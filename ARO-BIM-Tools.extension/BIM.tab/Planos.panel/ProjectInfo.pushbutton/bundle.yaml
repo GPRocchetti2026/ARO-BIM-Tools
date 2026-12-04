@@ -1,0 +1,7 @@
+title:
+  es_es: "Project\nInfo"
+  en_us: "Project\nInfo"
+tooltip:
+  es_es: Actualiza el bloque PROJECT INFORMATION a partir de la dirección (jurisdicción, zonificación y códigos). El resto de los campos se editan en la ventana antes de aplicar.
+  en_us: Updates the PROJECT INFORMATION block from the property address (jurisdiction, zoning and codes).
+author: ""

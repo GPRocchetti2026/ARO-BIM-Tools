@@ -1,0 +1,73 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Project Information" Width="620" SizeToContent="Height"
+        WindowStartupLocation="CenterScreen" ResizeMode="NoResize"
+        FontFamily="Segoe UI" FontSize="12">
+    <Grid Margin="14">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="150"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="Auto"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Dirección:" VerticalAlignment="Center" FontWeight="Bold"/>
+        <TextBox Grid.Row="0" Grid.Column="1" x:Name="direccion" Margin="0,3" Padding="3"/>
+        <Button Grid.Row="0" Grid.Column="2" Content="Buscar" Margin="6,3,0,3" Padding="12,2"
+                Click="buscar" IsDefault="True"/>
+
+        <TextBlock Grid.Row="1" Grid.ColumnSpan="3" x:Name="estado" Margin="0,2,0,10"
+                   Foreground="Gray" TextWrapping="Wrap"
+                   Text="Escribe la dirección completa (calle, ciudad, FL, código postal) y pulsa Buscar."/>
+
+        <TextBlock Grid.Row="2" Text="Area of project:" VerticalAlignment="Center"/>
+        <TextBox Grid.Row="2" Grid.Column="1" Grid.ColumnSpan="2" x:Name="area" Margin="0,3" Padding="3"/>
+
+        <TextBlock Grid.Row="3" Text="Jurisdiction:" VerticalAlignment="Center"/>
+        <TextBox Grid.Row="3" Grid.Column="1" Grid.ColumnSpan="2" x:Name="jurisdiccion" Margin="0,3" Padding="3"/>
+
+        <TextBlock Grid.Row="4" Text="Zoning designation:" VerticalAlignment="Center"/>
+        <TextBox Grid.Row="4" Grid.Column="1" Grid.ColumnSpan="2" x:Name="zoning" Margin="0,3" Padding="3"/>
+
+        <TextBlock Grid.Row="5" Text="Code references:" VerticalAlignment="Top" Margin="0,6,0,0"/>
+        <TextBox Grid.Row="5" Grid.Column="1" Grid.ColumnSpan="2" x:Name="codigos" Margin="0,3" Padding="3"
+                 AcceptsReturn="True" Height="120" VerticalScrollBarVisibility="Auto"/>
+
+        <TextBlock Grid.Row="6" Text="Occupancy:" VerticalAlignment="Center"/>
+        <TextBox Grid.Row="6" Grid.Column="1" Grid.ColumnSpan="2" x:Name="ocupacion" Margin="0,3" Padding="3"/>
+
+        <TextBlock Grid.Row="7" Text="Occupancy count:" VerticalAlignment="Center"/>
+        <TextBox Grid.Row="7" Grid.Column="1" Grid.ColumnSpan="2" x:Name="ocupacion_cant" Margin="0,3" Padding="3"/>
+
+        <TextBlock Grid.Row="8" Text="Construction type:" VerticalAlignment="Center"/>
+        <TextBox Grid.Row="8" Grid.Column="1" Grid.ColumnSpan="2" x:Name="construccion" Margin="0,3" Padding="3"/>
+
+        <TextBlock Grid.Row="9" Text="Level of alteration:" VerticalAlignment="Center"/>
+        <TextBox Grid.Row="9" Grid.Column="1" Grid.ColumnSpan="2" x:Name="alteracion" Margin="0,3" Padding="3"/>
+
+        <TextBlock Grid.Row="10" Grid.ColumnSpan="3" Margin="0,8,0,0" Foreground="Gray" TextWrapping="Wrap"
+                   Text="Code references: un código por línea (el corte en dos líneas en el plano se hace solo). Los campos que no están en el bloque aparecen deshabilitados."/>
+
+        <StackPanel Grid.Row="11" Grid.ColumnSpan="3" Orientation="Horizontal"
+                    HorizontalAlignment="Right" Margin="0,12,0,0">
+            <CheckBox x:Name="cambiar_condado" IsChecked="True" VerticalAlignment="Center"
+                      Margin="0,0,16,0" IsEnabled="False"
+                      Content="Cambiar el county en las notas (pulsa Buscar primero)"/>
+            <Button Content="Aplicar" Padding="18,4" Click="aplicar"/>
+            <Button Content="Cancelar" Padding="18,4" Margin="8,0,0,0" IsCancel="True"/>
+        </StackPanel>
+    </Grid>
+</Window>

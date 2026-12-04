@@ -1,0 +1,7 @@
+title:
+  es_es: "Etiquetar\nMuros Nuevos"
+  en_us: "Tag\nNew Walls"
+tooltip:
+  es_es: Etiqueta en la vista activa solo los muros con estado de fase "New" (nuevos en la fase de la vista). Se salta los muros que ya tienen etiqueta.
+  en_us: Tags only walls whose phase status is "New" in the active view's phase. Skips walls that are already tagged.
+author: ""

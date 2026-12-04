@@ -1,0 +1,7 @@
+title:
+  es_es: "Limpiar\nVista"
+  en_us: "Clean\nView"
+tooltip:
+  es_es: Limpia por completo la vista activa (o las vistas seleccionadas en el Navegador de proyectos) - quita plantilla de vista, filtros, modificaciones gráficas de categorías y elementos, elementos y categorías ocultos, modos temporales, visibilidad de subproyectos y modificaciones de vínculos. Shift+clic elige las vistas de una lista.
+  en_us: Fully cleans the active view (or the views selected in the Project Browser) - removes view template, filters, category and element graphic overrides, hidden elements and categories, temporary modes, workset visibility and link overrides. Shift+click picks views from a list.
+author: ""
